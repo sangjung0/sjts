@@ -23,7 +23,7 @@ export default defineConfig({
   esbuildOptions(options) {
     options.alias = {
       ...(options.alias ?? {}),
-      "@": path.join(__dirname, "src"),
+      "@sj/sjts": path.join(__dirname, "src"),
     };
   },
 });

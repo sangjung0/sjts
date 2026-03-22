@@ -1,4 +1,4 @@
-import { envString, env } from "@/util";
+import { envString, env } from "@sj/sjts/util";
 
 // Types
 type Level = "debug" | "info" | "warn" | "error" | "silent";

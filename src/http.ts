@@ -1,4 +1,4 @@
-import { logger } from "@/logger";
+import { logger } from "@sj/sjts/logger";
 import axios, { type AxiosInstance, type AxiosRequestConfig } from "axios";
 
 export function generateAPI(baseURL: string) {
